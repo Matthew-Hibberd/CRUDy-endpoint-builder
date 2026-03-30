@@ -1,0 +1,9 @@
+{
+  "requests": [],
+  "environments": [
+    {
+      "name": "default",
+      "vars": {}
+    }
+  ]
+}
